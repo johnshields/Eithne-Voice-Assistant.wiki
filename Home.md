@@ -6,16 +6,17 @@
 alt="GMIT Logo" width="500" height="200"/>
 </p></a>
 
-
-<H3 align="center">John Shields - G00348436</H3>
-
 ***
 
 <a href="https://github.com/johnshields/Eithne-Voice-Assistant">
 <p align="center"><img src="https://bit.ly/3eqTQ8r" alt="eithne_logo" width="200"/></p>
 </a>
 
+
+<H3 align="center">John Shields - G00348436</H3>
+
 * GitHub Repository URL: https://github.com/johnshields/Eithne-Voice-Assistant
+***
 
 # Overview
 
@@ -29,7 +30,8 @@ project's goal was then altered to be a Voice Assistant in Python with skills en
 The application designed is a Voice Assistant by the name of Eithne. Eithne takes in a voice command from a user and
 responds to the user depending on the commands (Figure Below). The user's voice input is done by
 a [Speech Recognition](https://pypi.org/project/SpeechRecognition/) import and Eithne's voice comes from
-the [Google Text-To-Speech](https://pypi.org/project/gTTS/) import.
+the [Google Text-To-Speech](https://pypi.org/project/gTTS/) import. 
+The skills/features Eithne performs are shown with figures below. 
 
 ### User Input and Response System
 
@@ -73,11 +75,6 @@ See the figures below for demonstrations of how the user interacts with Eithne's
 ![history](https://user-images.githubusercontent.com/26766163/115704375-34ed7880-a363-11eb-884b-d75f6cc6e5fb.png)
 
 # Gestures of this application
-
-***Consider how gestures can be incorporated into the application, providing a justification for the ones that you pick.
-This is an important research element for the project and needs to explain how the gestures fit into the solution you
-are creating.***
-
 The application is entirely controlled by voice. Meaning the gestures implemented are user commands and also what
 Eithne says back to the user. The user controls Eithne by having almost a conversation for each command as they always
 get a response no matter what the user says. Being a voice assistant, the commands had to be pretty open so that they would
@@ -92,6 +89,8 @@ in ***Architecture for the solution***.
 For the features Google Search, Google Maps, Wikipedia, YouTube Queries and Website the user is required to say two commands.
 On for activating the feature and one for controlling what they want the feature to do. 
 There are figures under the commands for these features for further explanation.
+
+## Gesture Commands
 
 | User wants to know the VA's name or wants to say hello.|  |
 | :-------------      |:-------------|
@@ -188,17 +187,23 @@ After the User says their name Eithne will say Hi with the user's name (Figure b
 | quit              | So long |
 
 # Hardware used in creating the application
-
-***You are not limited to the hardware listed above. If you have your own hardware, or hardware simulator that you wish
-to use, then feel free. The purpose of each piece of hardware should be given with a comparison to other options
-available.***
+Being a Voice focused application, the hardware scope used in development is small, consisting of only a ***TONOR USB Microphone Kit Q9 Condenser Computer Cardioid Mic***.
+A Raspberry Pi would have been a great addition but unfortunately, due to the Voice Assistant idea being an improvisation. There was not enough time to acquire one before the project's deadline.
 
 # Architecture for the solution
 
-***The full architecture for the solution, including the class diagrams, any data models, communications and distributed
-elements that you are creating. The architecture must make sense when the gestures, and the hardware are combined.
-Justification is necessary in the documentation for this. You need to include a list of relevant libraries that you used
-in the project.***
+
+![py_diagram](https://user-images.githubusercontent.com/26766163/115790316-6fd0ca00-a3be-11eb-9664-970f63f1257a.png)
+
+![response_diagram](https://user-images.githubusercontent.com/26766163/115790274-634c7180-a3be-11eb-8aae-6e6134d77422.png)
+
+#### Relevant Libraries used:
+* [Speech Recognition ~= 3.8.1](https://pypi.org/project/SpeechRecognition/)
+* [Google Text-To-Speech ~= 2.2.2](https://pypi.org/project/gTTS/)
+* [Play Sound ~= 1.2.2](https://pypi.org/project/playsound/
+* [ChatterBot ~= 1.0.4](https://chatterbot.readthedocs.io/en/stable/index.html)
+* [PyAudio ~= 0.2.11](https://pypi.org/project/PyAudio/)
+
 
 ## ChatterBot
 
